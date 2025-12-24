@@ -1,0 +1,25 @@
+{
+    "name": "formafit-backend",
+    "version": "1.0.0",
+    "description": "ImageKit Authentication Backend for FormaFit iOS App",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --watch index.js"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "keywords": [
+        "imagekit",
+        "authentication",
+        "formafit"
+    ],
+    "author": "FormaFit",
+    "license": "UNLICENSED",
+    "private": true,
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2"
+    }
+}
